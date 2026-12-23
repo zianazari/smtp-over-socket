@@ -52,7 +52,3 @@ Requires Python 3 (standard library only — no dependencies).
 ## Scope and responsible use
 
 Only run these against mail servers you own or have explicit, written permission to test. Sending forged or deceptive email to systems you do not control is unauthorized access and is illegal in most jurisdictions. The author provides this for education and legitimate testing and is not responsible for misuse.
-
----
-
-*Created by Zia Nazari, April 2022 — nazari.zia@gmail.com*
