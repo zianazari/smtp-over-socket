@@ -1,4 +1,4 @@
-# smtp-on-socket
+# smtp-over-socket
 
 Two small Python scripts that speak the SMTP protocol directly over a TCP socket — one plaintext, one over SSL/TLS — to show how email is actually sent at the wire level, and why plain SMTP cannot verify who a message really comes from.
 
